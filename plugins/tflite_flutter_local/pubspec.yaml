@@ -1,0 +1,10 @@
+name: tflite_flutter
+description: Local stub of tflite_flutter plugin for offline tests
+version: 0.1.0
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+# 👇 Quitamos la sección "flutter.plugin" porque este paquete no tiene código nativo
+dependencies:
+  flutter:
+    sdk: flutter
